@@ -1,0 +1,6 @@
+{
+  "name": "ദിനാചരണ കലണ്ടർ",
+  "description": "ദേശീയ, അന്തർദേശീയ, പരിസ്ഥിതി, ശാസ്ത്ര, വിദ്യാഭ്യാസ വാർഷിക ദിനാചരണങ്ങളുടെ സമഗ്ര മലയാളം കലണ്ടർ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
